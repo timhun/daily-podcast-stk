@@ -1,5 +1,5 @@
 {
-  "overall_score": -0.7938682238260905,
+  "overall_score": -0.8167101144790649,
   "bullish_ratio": 0.0,
   "layer": 1,
   "symbols": {
@@ -31,7 +31,7 @@
       "sentiment_score": 0.0
     },
     "MSFT": {
-      "sentiment_score": 0.0
+      "sentiment_score": -0.7457720637321472
     },
     "TSLA": {
       "sentiment_score": 0.0
