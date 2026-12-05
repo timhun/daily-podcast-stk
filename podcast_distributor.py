@@ -1,7 +1,9 @@
 import os
 import datetime
+import subprocess
 import pytz
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 try:
     from mutagen.mp3 import MP3
 except Exception:
@@ -9,7 +11,10 @@ except Exception:
 from feedgen.feed import FeedGenerator
 from loguru import logger
 import json
-from cloud_manager import upload_rss
+try:
+    from cloud_manager import upload_rss
+except Exception:
+    upload_rss = None
 try:
     from slack_sdk import WebClient
 except Exception:
@@ -27,6 +32,13 @@ logger.add(config['logging']['file'], rotation=config['logging']['rotation'])
 B2_BASE = f"https://f005.backblazeb2.com/file/{config['b2_podcast_prefix']}"
 RSS_FILE = config['data_paths']['rss']
 COVER_URL = "https://timhun.github.io/daily-podcast-stk/img/cover.jpg"
+ITUNES_DURATION_TAG = "{http://www.itunes.com/dtds/podcast-1.0.dtd}duration"
+
+CHANNEL_FOOTER = """▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。"""
 
 FIXED_DESCRIPTION = """(測試階段)一個適合上班族在最短時間做短線交易策略的節目!
 每集節目由涵蓋最新市場數據與 AI 趨勢，專注市值型ETF短線交易策略(因為你沒有無限資金可以東買買西買買，更沒有時間研究個股)！
@@ -36,6 +48,51 @@ FIXED_DESCRIPTION = """(測試階段)一個適合上班族在最短時間做短�
 \n\n
 🔔 訂閱 Apple Podcasts 或 Spotify，掌握每日雙時段更新。掌握每日美股、台股、AI工具與新創投資機會！\n\n
 📮 主持人：幫幫忙  \n\n  YT頻道\n 幫幫忙 \n\n https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ?si=DdbwhP6G_vVf_Fv5"""
+
+
+def _format_iso_date(date: str) -> str:
+    """將 YYYYMMDD 轉成 YYYY-MM-DD；其他格式原樣返回。"""
+    clean = str(date or "").strip()
+    if len(clean) == 8 and clean.isdigit():
+        return f"{clean[:4]}-{clean[4:6]}-{clean[6:8]}"
+    return clean
+
+
+def resolve_episode_title(date: str, mode: str, script: str = "", repo_dir: str | None = None) -> str:
+    """從 docs/script_{mode}.txt 的最新 commit 取得與 YouTube/FB 一致的集數標題。"""
+    target_repo = repo_dir or os.path.dirname(os.path.abspath(__file__))
+    script_rel = f"docs/script_{mode}.txt"
+    try:
+        completed = subprocess.run(
+            ["git", "-C", target_repo, "log", "-1", "--format=%s", "--", script_rel],
+            capture_output=True,
+            text=True,
+            timeout=5,
+        )
+        if completed.returncode == 0:
+            subject = completed.stdout.strip()
+            prefix = "podcast script: "
+            if subject.startswith(prefix):
+                resolved = subject[len(prefix):].strip()
+                if resolved:
+                    return resolved
+    except Exception as exc:
+        logger.warning(f"⚠️ 無法從 git log 取得集數標題（{script_rel}）：{exc}")
+
+    iso_date = _format_iso_date(date)
+    if mode == "us":
+        return f"TriLine 早報 {iso_date}｜美股盤後分析與台股開盤前策略"
+    if mode == "tw":
+        return f"TriLine 晚報 {iso_date}｜台股盤後分析與美股開盤前策略"
+    return f"幫幫忙每日投資快報 - {mode}（{date}_{mode}）"
+
+
+def build_episode_description(script: str, mode: str = "") -> str:
+    """組合當集完整逐字稿與頻道資訊頁尾；無逐字稿時退回預設簡介。"""
+    clean_script = (script or "").strip()
+    if clean_script:
+        return f"{clean_script}\n\n{CHANNEL_FOOTER}"
+    return FIXED_DESCRIPTION
 
 
 def summarize_symbol_strategy(symbol, result):
@@ -87,30 +144,75 @@ def build_strategy_digest(strategy_results, mode=None):
     return "\n".join(lines)
 
 
+def _is_boilerplate_description(desc: str) -> bool:
+    """判斷描述是否為舊版固定測試文案。"""
+    text = (desc or "").strip()
+    return not text or "(測試階段)" in text or text == FIXED_DESCRIPTION.strip()
+
+
+def _parse_pub_date(pub_str: str) -> datetime.datetime:
+    """解析 RSS pubDate 成可排序的 UTC datetime。"""
+    try:
+        dt = parsedate_to_datetime((pub_str or "").strip())
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return dt.astimezone(datetime.timezone.utc)
+    except Exception:
+        return datetime.datetime.min.replace(tzinfo=datetime.timezone.utc)
+
+
 def parse_existing_rss(rss_path):
-    existing_entries = []
+    """解析既有 RSS 並依 guid / enclosure_url 去重。"""
+    by_key = {}
     if os.path.exists(rss_path):
         try:
             tree = ET.parse(rss_path)
             root = tree.getroot()
             channel = root.find('channel')
+            if channel is None:
+                return []
             for item in channel.findall('item'):
+                enc_el = item.find('enclosure')
+                enc_url = enc_el.get('url', '').strip() if enc_el is not None else ''
+                enc_len = enc_el.get('length', '0') if enc_el is not None else '0'
+                enc_type = enc_el.get('type', 'audio/mpeg') if enc_el is not None else 'audio/mpeg'
+                guid_el = item.find('guid')
+                guid = (guid_el.text or '').strip() if guid_el is not None else ''
+                canonical_guid = guid or enc_url
+                if not canonical_guid:
+                    continue
+                title_el = item.find('title')
+                desc_el = item.find('description')
+                pub_el = item.find('pubDate')
+                dur_el = item.find(ITUNES_DURATION_TAG)
                 entry = {
-                    'title': item.find('title').text,
-                    'description': item.find('description').text,
-                    'enclosure_url': item.find('enclosure').get('url'),
-                    'enclosure_length': item.find('enclosure').get('length', '0'),
-                    'enclosure_type': item.find('enclosure').get('type', 'audio/mpeg'),
-                    'pubDate': item.find('pubDate').text,
-                    'guid': item.find('guid').text if item.find('guid') is not None else item.find('enclosure').get('url')
+                    'title': (title_el.text or '') if title_el is not None else '',
+                    'description': (desc_el.text or '') if desc_el is not None else '',
+                    'enclosure_url': enc_url or canonical_guid,
+                    'enclosure_length': enc_len or '0',
+                    'enclosure_type': enc_type or 'audio/mpeg',
+                    'pubDate': (pub_el.text or '') if pub_el is not None else '',
+                    'guid': canonical_guid,
+                    'duration': (dur_el.text or '').strip() if dur_el is not None else '',
                 }
-                existing_entries.append(entry)
+                existing = by_key.get(canonical_guid)
+                if existing is None:
+                    by_key[canonical_guid] = entry
+                else:
+                    new_rich = not _is_boilerplate_description(entry['description'])
+                    old_rich = not _is_boilerplate_description(existing['description'])
+                    if (new_rich and not old_rich) or (
+                        new_rich == old_rich
+                        and len(entry['description']) > len(existing['description'])
+                    ):
+                        by_key[canonical_guid] = entry
         except ET.ParseError as e:
             logger.warning(f"RSS 解析錯誤: {e}，重新創建 RSS。")
-    return existing_entries
+    return list(by_key.values())
 
-def generate_rss(date, mode, script, audio_url, strategy_results):
-    # 初始化 Feed
+
+def create_feed_generator():
+    """建立並設定共用 FeedGenerator 頻道中繼資料。"""
     fg = FeedGenerator()
     fg.load_extension("podcast")
     fg.id("https://timhun.github.io/daily-podcast-stk")
@@ -126,16 +228,43 @@ def generate_rss(date, mode, script, audio_url, strategy_results):
     fg.podcast.itunes_explicit("no")
     fg.podcast.itunes_author("幫幫忙AI投資腦")
     fg.podcast.itunes_owner(name="幫幫忙AI投資腦", email="tim.oneway@gmail.com")
+    return fg
 
-    # 加入歷史集數
-    existing_entries = parse_existing_rss(RSS_FILE)
-    for entry in existing_entries:
-        fe = fg.add_entry()
-        fe.title(entry['title'])
-        fe.description(entry['description'])
-        fe.enclosure(entry['enclosure_url'], entry['enclosure_length'], entry['enclosure_type'])
+
+def _add_feed_entry(fg, entry):
+    """將一筆正規化集數寫入 FeedGenerator。"""
+    desc = entry.get('description') or ''
+    guid = entry.get('guid') or entry.get('enclosure_url') or ''
+    fe = fg.add_entry()
+    fe.title(entry.get('title') or '')
+    fe.description(desc)
+    if desc:
+        fe.content(desc, type="CDATA")
+        fe.podcast.itunes_summary(desc[:500])
+    fe.enclosure(
+        entry.get('enclosure_url') or guid,
+        str(entry.get('enclosure_length') or '0'),
+        entry.get('enclosure_type') or 'audio/mpeg',
+    )
+    if entry.get('pubDate'):
         fe.pubDate(entry['pubDate'])
-        fe.guid(entry['guid'], permalink=True)
+    if entry.get('duration'):
+        fe.podcast.itunes_duration(entry['duration'])
+    fe.guid(guid, permalink=False)
+    return fe
+
+
+def generate_rss(date, mode, script, audio_url, strategy_results=None):
+    strategy_results = strategy_results or {}
+    fg = create_feed_generator()
+
+    # 讀取既有集數、去重並排除本集 URL（feedgen 會把最後加入的放最前面，故反序匯入舊集數）
+    existing_entries = [
+        entry for entry in parse_existing_rss(RSS_FILE)
+        if entry.get('guid') != audio_url and entry.get('enclosure_url') != audio_url
+    ]
+    for entry in reversed(existing_entries):
+        _add_feed_entry(fg, entry)
 
     # 查找最新集數資料夾
     episodes_dir = config['data_paths']['podcast']
@@ -158,36 +287,34 @@ def generate_rss(date, mode, script, audio_url, strategy_results):
         logger.warning(f"⚠️ 讀取 mp3 時長失敗：{e}")
         duration = None
 
-    # 設置發布日期
+    # 設置發布日期、同步標題與完整逐字稿描述
     tz = pytz.timezone("Asia/Taipei")
     pub_date = tz.localize(datetime.datetime.strptime(date, "%Y%m%d"))
-    title = f"幫幫忙每日投資快報 - {'台股' if mode == 'tw' else '美股'}（{date}_{mode}）"
+    title = resolve_episode_title(date, mode, script)
+    full_description = build_episode_description(script, mode)
 
-    # 使用腳本作為描述並附加策略摘要
-    #full_description = FIXED_DESCRIPTION + script[:200] + "..." if script else FIXED_DESCRIPTION
-    full_description = FIXED_DESCRIPTION 
-    #digest = build_strategy_digest(strategy_results, mode)
-    #if digest:
-    #    full_description = f"{full_description}\n\n策略戰報\n{digest}"
-
-    # 新增集數
-    fe = fg.add_entry()
-    fe.id(audio_url)
-    fe.title(title)
-    fe.description(full_description)
-    fe.content(full_description, type="CDATA")
-    fe.enclosure(audio_url, str(os.path.getsize(audio)), "audio/mpeg")
-    fe.pubDate(pub_date)
-    if duration:
-        fe.podcast.itunes_duration(str(datetime.timedelta(seconds=duration)))
-    fe.podcast.itunes_summary(full_description[:500])
-    #fe.podcast.itunes_keywords("投資, AI, 美股, 台股, ETF")
+    # 新增本集（最後加入會排在 RSS 最上方）
+    _add_feed_entry(
+        fg,
+        {
+            'title': title,
+            'description': full_description,
+            'enclosure_url': audio_url,
+            'enclosure_length': str(os.path.getsize(audio)),
+            'enclosure_type': 'audio/mpeg',
+            'pubDate': pub_date,
+            'guid': audio_url,
+            'duration': str(datetime.timedelta(seconds=duration)) if duration else '',
+        },
+    )
 
     # 輸出 RSS
     try:
         os.makedirs(os.path.dirname(RSS_FILE), exist_ok=True)
         fg.rss_file(RSS_FILE)
         logger.info(f"✅ 已產生 RSS Feed：{RSS_FILE}")
+        if upload_rss is None:
+            raise RuntimeError("upload_rss not available")
         rss_url = upload_rss(RSS_FILE)
         logger.info(f"RSS 上傳至 B2: {rss_url}")
         if WebClient is not None:
