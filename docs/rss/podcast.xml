@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Mon, 07 Dec 2026 11:51:27 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-07｜台股盤後分析與美股開盤前策略</title><description>台股今天重挫 2077.18 點、跌幅達約 5.07%，帳面一片綠油油的時候，最容易做出後悔的決定——先深呼吸，我們一起把盤面拆開來看。各位朋友大家好，我是幫幫忙，今天是 12 月 7 日週一傍晚的台股盤後筆記，我們不只拆解今天台股資金藏在哪裡，也會一併整理今晚美股開盤前的觀察重點與部位節奏。先報正式收盤數字，加權指數收在 38886.28 點，較前一交易日下跌2077.18點，跌幅約 5.07%。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Mon, 07 Dec 2026 23:40:47 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-07｜美股盤後分析與台股開盤前策略</title><description>12 月 7 日週一，美股收盤後，費半暴跌近 4% 而道瓊僅跌 0.6%，這巨大的落差不是噪音，而是華爾街資金正在從 AI 泡沫撤離的訊號。今天台股開盤前，我們必須解讀這 4% 背後的資金真相。早安，我是幫幫忙。這集用四大 ETF 代理反映華爾街風向，讓你在九點開盤前站穩腳步。
+
+四個位置，一個一個看。SPY 收在 721.14，跌約 0.95%；QQQ 收在 644.16，跌約 1.57%；DIA 收在 504.42，跌約 0.62%；SOXX 收在 131.86，跌約 4.17%。SOXX 跌幅遠大於 DIA，顯示資金正在從高風險科技股撤離，轉向防禦型資產。這直接預示今天台股電子股開盤將承受重壓，尤其是 AI 供應鏈。
+
+看著這四個位置的強弱對比，就能感覺得出資金在科技股與防禦股之間怎麼搬家。過去 12 小時最重要的新聞：AI 面，輝達自 2006 年以來首度延後提交 10-Q 季報，加上董事會重查受管制產品出貨，引發外資大風吹，最低甚至喊到 130 美元，拖累台積電與 AI 權值股。這不僅是輝達的問題，而是整個 AI 供應鏈的風險訊號。總經面，那指跌約 1%，市場緊盯 Fed。投資面，國泰世華指出外資連兩賣。投資情緒上，CNN 恐懼貪婪指數報 32 分，屬於「恐懼」；散戶多空比為 -2.56%；本日新聞輿情整體偏「偏空」。
+
+開盤前策略擬定：先觀察電子權值與 AI 供應鏈是否開低守穩，切忌盲目搶接。目前風險雷達仍有 3 項警示，參考水位維持在 15% 上下。現階段比較適合保留七成以上現金，偏向輕倉防守的節奏，先把資金保護好，等趨勢更明朗再說。這就是 12 月 7 日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[12 月 7 日週一，美股收盤後，費半暴跌近 4% 而道瓊僅跌 0.6%，這巨大的落差不是噪音，而是華爾街資金正在從 AI 泡沫撤離的訊號。今天台股開盤前，我們必須解讀這 4% 背後的資金真相。早安，我是幫幫忙。這集用四大 ETF 代理反映華爾街風向，讓你在九點開盤前站穩腳步。
+
+四個位置，一個一個看。SPY 收在 721.14，跌約 0.95%；QQQ 收在 644.16，跌約 1.57%；DIA 收在 504.42，跌約 0.62%；SOXX 收在 131.86，跌約 4.17%。SOXX 跌幅遠大於 DIA，顯示資金正在從高風險科技股撤離，轉向防禦型資產。這直接預示今天台股電子股開盤將承受重壓，尤其是 AI 供應鏈。
+
+看著這四個位置的強弱對比，就能感覺得出資金在科技股與防禦股之間怎麼搬家。過去 12 小時最重要的新聞：AI 面，輝達自 2006 年以來首度延後提交 10-Q 季報，加上董事會重查受管制產品出貨，引發外資大風吹，最低甚至喊到 130 美元，拖累台積電與 AI 權值股。這不僅是輝達的問題，而是整個 AI 供應鏈的風險訊號。總經面，那指跌約 1%，市場緊盯 Fed。投資面，國泰世華指出外資連兩賣。投資情緒上，CNN 恐懼貪婪指數報 32 分，屬於「恐懼」；散戶多空比為 -2.56%；本日新聞輿情整體偏「偏空」。
+
+開盤前策略擬定：先觀察電子權值與 AI 供應鏈是否開低守穩，切忌盲目搶接。目前風險雷達仍有 3 項警示，參考水位維持在 15% 上下。現階段比較適合保留七成以上現金，偏向輕倉防守的節奏，先把資金保護好，等趨勢更明朗再說。這就是 12 月 7 日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261208_us.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261208_us.mp3" length="2183043" type="audio/mpeg"/><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:02:16</itunes:duration><itunes:summary>12 月 7 日週一，美股收盤後，費半暴跌近 4% 而道瓊僅跌 0.6%，這巨大的落差不是噪音，而是華爾街資金正在從 AI 泡沫撤離的訊號。今天台股開盤前，我們必須解讀這 4% 背後的資金真相。早安，我是幫幫忙。這集用四大 ETF 代理反映華爾街風向，讓你在九點開盤前站穩腳步。
+
+四個位置，一個一個看。SPY 收在 721.14，跌約 0.95%；QQQ 收在 644.16，跌約 1.57%；DIA 收在 504.42，跌約 0.62%；SOXX 收在 131.86，跌約 4.17%。SOXX 跌幅遠大於 DIA，顯示資金正在從高風險科技股撤離，轉向防禦型資產。這直接預示今天台股電子股開盤將承受重壓，尤其是 AI 供應鏈。
+
+看著這四個位置的強弱對比，就能感覺得出資金在科技股與防禦股之間怎麼搬家。過去 12 小時最重要的新聞：AI 面，輝達自 2006 年以來首度延後提交 10-Q 季報，加上董事會重查受管制產品出貨，引發外資大風吹，最低甚至喊到 130 美元，拖累台積電與 AI 權值股。這不僅是輝達的問題，而是整個 AI 供應鏈的風險訊號。總經面，那指跌約 1%，市場緊盯 Fed。投</itunes:summary></item><item><title>TriLine 晚報 2026-12-07｜台股盤後分析與美股開盤前策略</title><description>台股今天重挫 2077.18 點、跌幅達約 5.07%，帳面一片綠油油的時候，最容易做出後悔的決定——先深呼吸，我們一起把盤面拆開來看。各位朋友大家好，我是幫幫忙，今天是 12 月 7 日週一傍晚的台股盤後筆記，我們不只拆解今天台股資金藏在哪裡，也會一併整理今晚美股開盤前的觀察重點與部位節奏。先報正式收盤數字，加權指數收在 38886.28 點，較前一交易日下跌2077.18點，跌幅約 5.07%。
 
 先量一下今天盤面體溫：在追蹤的 500 檔主要股票裡，今天有 24 檔收紅、4 檔平盤、472 檔收黑。多數個股同步承受賣壓，這種時候最重要的不是急著接刀，而是觀察哪些族群能逆勢撐住。過去12小時最重要的新聞：AI面，「輝達爆內控重大缺失延交財報 台積電鳳凰城廠同日慶祝擴建」以及「輝達財報延遲引爆賣壓！台股狂瀉2077點掉下3萬9收最低、力旺獨扛千金股漲停紅旗，Yahoo財經掃描」；投資面，Yahoo股市台股指出「台股狂瀉2077點！ 外資僅賣107億 專家揭『真正賣壓』來源」；總經面，Yahoo股市國際指出「嘲諷聯準會患『通膨恐懼症』 一文看懂川普為何再度要求降息、而且要『大幅』」。投資情緒上，CNN 恐懼貪婪指數報 40 分、屬於「恐懼」（觀測日 2026-12-07）；期貨小台散戶多空比為 -2.56%（2026-11-26）；本日新聞輿情整體偏「偏空」（0則偏多、5則偏空）。
 
