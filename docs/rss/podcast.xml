@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Thu, 10 Dec 2026 11:43:42 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-10｜台股盤後分析與美股開盤前策略</title><description>台股今天穩步收紅、上漲 246.83 點，看似風平浪靜的盤面底下，其實藏著幾個很值得留意的資金線索。各位朋友大家好，我是幫幫忙，今天是 12 月 10 日週四傍晚的台股盤後筆記，我們不只拆解今天台股資金藏在哪裡，也會一併整理今晚美股開盤前的觀察重點與部位節奏。先報正式收盤數字，加權指數收在 38880.12 點，較前一交易日上漲246.83點，漲幅約 0.64%。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 16 Dec 2026 15:46:26 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-10｜美股盤後分析與台股開盤前策略</title><description>費半昨晚重挫超過5%，但台積電ADR卻逆勢暴漲5.4%。同一個晚上，AI半導體被狠砍，台積電卻被搶——錢到底去了哪裡？早安，我是幫幫忙。12月10日週四美股收盤，今天台股九點開盤前，我們幫你拆這條資金搬家的因果鏈。這集用四大ETF代理來反映華爾街資金風向，漲跌幅度能對應大盤方向，讓你在開盤前先站穩腳步。
+
+先看四個坐標。SPY收703.5，跌2.93%；QQQ收632.6，跌3.23%；DIA收491.58，跌3.16%；SOXX收128.74，跌5.02%。注意一個關鍵細節：道瓊跌3.16%，比SPY的2.93%更深。這代表什麼？資金不是在科技股跟防禦股之間搬家，而是全面撤出風險資產。連道瓊這種相對抗跌的藍籌都守不住，說明昨晚不是板塊輪動，是避險模式全開。費半跌5%最兇，但台積電ADR逆勢漲5.4%——錢不是離開半導體，是在半導體內部做汰弱換強。今天台股電子權值股開盤壓力一定大，但具備AI產能題材的個股，相對有機會被資金青睞。
+
+過去12小時有兩條因果鏈值得你記住。第一條：台積電ADR大漲5.4%，加上德州廠宣布擬導入2奈米或更先進製程，輝達也強漲3.8%。長線資金仍在押注AI產能擴張，台積電是明確受益者。第二條：AI產業多家巨頭同步加碼投資，但市場情緒并未因此好轉。CNN恐懼貪婪指數報22分，落在極度恐懼區間——消息面偏多，情緒面卻極度悲觀，這種矛盾往往預示短線波動劇烈。本日新聞輿情整體偏多，4則偏多、1則偏空。但極度恐懼加上費半重挫，說明市場對高估值AI股的分歧正在加大。多空拉鋸之下，今天台指的開盤品質會非常關鍵。
+
+回到開場的問題：費半跌5%、台積電漲5.4%，錢到底去哪了？答案是——市場正在對AI半導體做內部汰選，同時全面拉高避險水位。目前風險雷達有3項警示：費半單日重挫5%、恐懼貪婪指數僅22分、道瓊跌幅深於SPY。三個訊號指向同一件事——短線波動風險尚未解除。從風險管理的角度，目前環境偏向保守配置會比積極進取更合適。今天開盤先觀察電子權值與AI供應鏈能否開低守穩，切忌盲目搶反彈。這就是12月10日的早報筆記，祝你操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[費半昨晚重挫超過5%，但台積電ADR卻逆勢暴漲5.4%。同一個晚上，AI半導體被狠砍，台積電卻被搶——錢到底去了哪裡？早安，我是幫幫忙。12月10日週四美股收盤，今天台股九點開盤前，我們幫你拆這條資金搬家的因果鏈。這集用四大ETF代理來反映華爾街資金風向，漲跌幅度能對應大盤方向，讓你在開盤前先站穩腳步。
+
+先看四個坐標。SPY收703.5，跌2.93%；QQQ收632.6，跌3.23%；DIA收491.58，跌3.16%；SOXX收128.74，跌5.02%。注意一個關鍵細節：道瓊跌3.16%，比SPY的2.93%更深。這代表什麼？資金不是在科技股跟防禦股之間搬家，而是全面撤出風險資產。連道瓊這種相對抗跌的藍籌都守不住，說明昨晚不是板塊輪動，是避險模式全開。費半跌5%最兇，但台積電ADR逆勢漲5.4%——錢不是離開半導體，是在半導體內部做汰弱換強。今天台股電子權值股開盤壓力一定大，但具備AI產能題材的個股，相對有機會被資金青睞。
+
+過去12小時有兩條因果鏈值得你記住。第一條：台積電ADR大漲5.4%，加上德州廠宣布擬導入2奈米或更先進製程，輝達也強漲3.8%。長線資金仍在押注AI產能擴張，台積電是明確受益者。第二條：AI產業多家巨頭同步加碼投資，但市場情緒并未因此好轉。CNN恐懼貪婪指數報22分，落在極度恐懼區間——消息面偏多，情緒面卻極度悲觀，這種矛盾往往預示短線波動劇烈。本日新聞輿情整體偏多，4則偏多、1則偏空。但極度恐懼加上費半重挫，說明市場對高估值AI股的分歧正在加大。多空拉鋸之下，今天台指的開盤品質會非常關鍵。
+
+回到開場的問題：費半跌5%、台積電漲5.4%，錢到底去哪了？答案是——市場正在對AI半導體做內部汰選，同時全面拉高避險水位。目前風險雷達有3項警示：費半單日重挫5%、恐懼貪婪指數僅22分、道瓊跌幅深於SPY。三個訊號指向同一件事——短線波動風險尚未解除。從風險管理的角度，目前環境偏向保守配置會比積極進取更合適。今天開盤先觀察電子權值與AI供應鏈能否開低守穩，切忌盲目搶反彈。這就是12月10日的早報筆記，祝你操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261211_us.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261211_us.mp3" length="2927847" type="audio/mpeg"/><pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:03:02</itunes:duration><itunes:summary>費半昨晚重挫超過5%，但台積電ADR卻逆勢暴漲5.4%。同一個晚上，AI半導體被狠砍，台積電卻被搶——錢到底去了哪裡？早安，我是幫幫忙。12月10日週四美股收盤，今天台股九點開盤前，我們幫你拆這條資金搬家的因果鏈。這集用四大ETF代理來反映華爾街資金風向，漲跌幅度能對應大盤方向，讓你在開盤前先站穩腳步。
+
+先看四個坐標。SPY收703.5，跌2.93%；QQQ收632.6，跌3.23%；DIA收491.58，跌3.16%；SOXX收128.74，跌5.02%。注意一個關鍵細節：道瓊跌3.16%，比SPY的2.93%更深。這代表什麼？資金不是在科技股跟防禦股之間搬家，而是全面撤出風險資產。連道瓊這種相對抗跌的藍籌都守不住，說明昨晚不是板塊輪動，是避險模式全開。費半跌5%最兇，但台積電ADR逆勢漲5.4%——錢不是離開半導體，是在半導體內部做汰弱換強。今天台股電子權值股開盤壓力一定大，但具備AI產能題材的個股，相對有機會被資金青睞。
+
+過去12小時有兩條因果鏈值得你記住。第一條：台積電ADR大漲5.4%，加上德州廠宣布擬導入2奈米或更先進製程，輝達也強漲3.8%。長線資金仍在押注AI產能擴</itunes:summary></item><item><title>TriLine 晚報 2026-12-10｜台股盤後分析與美股開盤前策略</title><description>台股今天穩步收紅、上漲 246.83 點，看似風平浪靜的盤面底下，其實藏著幾個很值得留意的資金線索。各位朋友大家好，我是幫幫忙，今天是 12 月 10 日週四傍晚的台股盤後筆記，我們不只拆解今天台股資金藏在哪裡，也會一併整理今晚美股開盤前的觀察重點與部位節奏。先報正式收盤數字，加權指數收在 38880.12 點，較前一交易日上漲246.83點，漲幅約 0.64%。
 
 先量一下今天盤面體溫：在追蹤的 500 檔主要股票裡，今天有 406 檔收紅、26 檔平盤、68 檔收黑。超過七成股票一起收紅，代表今天不是只有少數權值股在硬撐，而是市場買盤真的願意普遍進場。過去12小時最重要的新聞：總經面，「聯準會升息後台股劇烈震盪，新聞事件整理與重點摘要」以及「Fed如期升息1碼 台股開高收小紅3萬9得又失」；AI面，「《鋒燦晶算師》台積電有『神祕慣性』？杜金龍獨家曝光『這時間點』慣性！點名年底作帳與明年布局關鍵：台塑集團、機器人『這4檔』」以及「輝達財報揭台灣客戶恐涉訴 經部：疑與違規轉運至中國有關」；投資面，Yahoo股市台股指出「國安基金護盤不等於危機解除！台股跌深 融資者2招自保」。投資情緒上，CNN 恐懼貪婪指數報 29 分、屬於「恐懼」（觀測日 2026-12-10）；期貨小台散戶多空比為 -2.56%（2026-11-26）；本日新聞輿情整體偏「分歧觀望」（2則偏多、3則偏空）。
 
