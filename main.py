@@ -63,9 +63,9 @@ def build_placeholder_df(symbol):
         'volume': [5_000_000] * periods
     })
 
-def main(mode):
+def main(mode, date_override: str = ""):
     TW_TZ = pytz.timezone("Asia/Taipei")
-    today = datetime.datetime.now(TW_TZ).strftime("%Y%m%d")
+    today = (date_override or "").strip() or datetime.datetime.now(TW_TZ).strftime("%Y%m%d")
     print(f"開始生成 {mode.upper()} 版 podcast，日期 {today}...")
 
     # 步驟1: 收集數據
@@ -219,5 +219,6 @@ def main(mode):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", required=True, choices=['us', 'tw'])
+    parser.add_argument("--date", default="", help="Optional YYYYMMDD broadcast date")
     args = parser.parse_args()
-    main(args.mode)
+    main(args.mode, args.date)

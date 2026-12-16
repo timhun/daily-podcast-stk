@@ -4,6 +4,11 @@ on:
   # /actions/workflows/tw2.yml/dispatches。這裡刻意沒有 schedule —— 讓 GitHub
   # 自己決定時間會跟 local 的 17:05 價格發布脫鉤，而且同一天可能跑兩次。
   workflow_dispatch:
+    inputs:
+      broadcast_date:
+        description: "Optional broadcast date YYYYMMDD"
+        required: false
+        default: ""
 
 # 兩次 dispatch 撞在一起時排隊而不是同時產一集（重複上傳到 B2 / RSS）。
 concurrency:
@@ -52,7 +57,7 @@ jobs:
       
       # 3. Run the main script
       - name: Run Podcast Generation
-        run: python main.py --mode tw
+        run: python main.py --mode tw --date "${{ github.event.inputs.broadcast_date }}"
       
       # 4. Commit and Push
       - name: Commit and Push changes

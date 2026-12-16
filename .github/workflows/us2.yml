@@ -3,6 +3,11 @@ on:
   # 時間由 local 的 TriLine 排程決定：07:00 的影片 job 推完文字稿後呼叫
   # /actions/workflows/us2.yml/dispatches。這裡刻意沒有 schedule，理由同 tw2.yml。
   workflow_dispatch:
+    inputs:
+      broadcast_date:
+        description: "Optional broadcast date YYYYMMDD"
+        required: false
+        default: ""
 
 concurrency:
   group: podcast-us
@@ -54,7 +59,7 @@ jobs:
         run: pip install -r requirements.txt
       
       - name: Run US Podcast
-        run: python main.py --mode us
+        run: python main.py --mode us --date "${{ github.event.inputs.broadcast_date }}"
       
       - name: Commit and push results
         run: |
