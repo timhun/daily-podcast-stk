@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 16 Dec 2026 16:58:33 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-14｜台股盤後分析與美股開盤前策略</title><description>今天是 12 月 14 日週一傍晚的台股盤後筆記。指數漲了兩百多點，但今天超過六成股票是黑的——這種盤面，賺錢的視角跟賠錢的視角完全相反。各位好，我是幫幫忙。加權指數收在 37028.17 點，上漲 213.78 點，漲幅 0.58%。數字漂亮，但漂亮的表象底下，資金正在做什麼事？今天幫大家拆這條線。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 16 Dec 2026 17:10:25 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-14｜美股盤後分析與台股開盤前策略</title><description>費半昨晚一根負3.28%，台積電ADR卻逆勢暴漲5.4%——同一個夜裡，為什麼半導體出現這種分裂訊號？三分鐘，帶你看懂今天台股開盤前最該注意的事。早安，我是幫幫忙。12月14日週一美股收盤，今天我們用四大ETF代理，拆解華爾街資金到底搬去了哪裡，讓你在九點開盤前先站穩腳步。
+
+先講結論：昨天美股不是全面崩跌，而是資金從科技股撤向防禦——費半跌3.28%是今天最該警覺的數字。你看跌幅梯度就懂了：QQQ跌約1.37%、SPY跌約1.11%、DIA跌約1.00%，越靠近純科技，跌幅越深。道瓊相對最抗跌，說明資金正在搬遷——從高beta科技股，移向波動較低的防禦型資產。費半跌3.28%是QQQ的兩倍多，半導體被集中提款，這個位置移動，會直接牽動今天台股電子權值股的開盤情緒。
+
+那資金為什麼只撤半導體、不撤全部科技？關鍵在一個矛盾：台積電ADR逆勢漲5.4%，輝達也漲3.8%，但費半整體還是跌3.28%。代表什麼？資金只集中在台積電個股，并非全面回流半導體板塊——大樹公升級，不代表整片森林都活了。新聞面上，有策略師指出AI和Fed的顧慮被市場放大，但恐懼沒有真正解除。CNN恐懼貪婪指數報22分，落在「極度恐懼」區間；期貨小台散戶多空比負2.56%，這是上個月舊數據，僅供方向參考，散戶偏空水位仍在。整體新聞輿情偏多，但情緒面和資金面明顯打架。
+
+所以今天開盤前，節奏怎麼拿捏？極度恐懼22分，歷史經驗通常對應短線技術性反彈，但費半跌3.28%代表半導體資金撤離訊號很強，這種反彈容易失敗。因此不宜全倉追高，也不宜空手觀望。風險雷達目前仍有2項警示，參考水位維持35%上下——進可攻、退可守，手上有部位能參與行情，身邊也留著充足現金應對突發震盪。回到開場那個問題：台積電漲、費半跌，這種分裂訊號告訴我們，現階段資金只認個股、不認板塊，盲目搶接半導體族群風險最高。這就是12月14日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[費半昨晚一根負3.28%，台積電ADR卻逆勢暴漲5.4%——同一個夜裡，為什麼半導體出現這種分裂訊號？三分鐘，帶你看懂今天台股開盤前最該注意的事。早安，我是幫幫忙。12月14日週一美股收盤，今天我們用四大ETF代理，拆解華爾街資金到底搬去了哪裡，讓你在九點開盤前先站穩腳步。
+
+先講結論：昨天美股不是全面崩跌，而是資金從科技股撤向防禦——費半跌3.28%是今天最該警覺的數字。你看跌幅梯度就懂了：QQQ跌約1.37%、SPY跌約1.11%、DIA跌約1.00%，越靠近純科技，跌幅越深。道瓊相對最抗跌，說明資金正在搬遷——從高beta科技股，移向波動較低的防禦型資產。費半跌3.28%是QQQ的兩倍多，半導體被集中提款，這個位置移動，會直接牽動今天台股電子權值股的開盤情緒。
+
+那資金為什麼只撤半導體、不撤全部科技？關鍵在一個矛盾：台積電ADR逆勢漲5.4%，輝達也漲3.8%，但費半整體還是跌3.28%。代表什麼？資金只集中在台積電個股，并非全面回流半導體板塊——大樹公升級，不代表整片森林都活了。新聞面上，有策略師指出AI和Fed的顧慮被市場放大，但恐懼沒有真正解除。CNN恐懼貪婪指數報22分，落在「極度恐懼」區間；期貨小台散戶多空比負2.56%，這是上個月舊數據，僅供方向參考，散戶偏空水位仍在。整體新聞輿情偏多，但情緒面和資金面明顯打架。
+
+所以今天開盤前，節奏怎麼拿捏？極度恐懼22分，歷史經驗通常對應短線技術性反彈，但費半跌3.28%代表半導體資金撤離訊號很強，這種反彈容易失敗。因此不宜全倉追高，也不宜空手觀望。風險雷達目前仍有2項警示，參考水位維持35%上下——進可攻、退可守，手上有部位能參與行情，身邊也留著充足現金應對突發震盪。回到開場那個問題：台積電漲、費半跌，這種分裂訊號告訴我們，現階段資金只認個股、不認板塊，盲目搶接半導體族群風險最高。這就是12月14日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261215_us.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261215_us.mp3" length="2637783" type="audio/mpeg"/><pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:02:44</itunes:duration><itunes:summary>費半昨晚一根負3.28%，台積電ADR卻逆勢暴漲5.4%——同一個夜裡，為什麼半導體出現這種分裂訊號？三分鐘，帶你看懂今天台股開盤前最該注意的事。早安，我是幫幫忙。12月14日週一美股收盤，今天我們用四大ETF代理，拆解華爾街資金到底搬去了哪裡，讓你在九點開盤前先站穩腳步。
+
+先講結論：昨天美股不是全面崩跌，而是資金從科技股撤向防禦——費半跌3.28%是今天最該警覺的數字。你看跌幅梯度就懂了：QQQ跌約1.37%、SPY跌約1.11%、DIA跌約1.00%，越靠近純科技，跌幅越深。道瓊相對最抗跌，說明資金正在搬遷——從高beta科技股，移向波動較低的防禦型資產。費半跌3.28%是QQQ的兩倍多，半導體被集中提款，這個位置移動，會直接牽動今天台股電子權值股的開盤情緒。
+
+那資金為什麼只撤半導體、不撤全部科技？關鍵在一個矛盾：台積電ADR逆勢漲5.4%，輝達也漲3.8%，但費半整體還是跌3.28%。代表什麼？資金只集中在台積電個股，并非全面回流半導體板塊——大樹公升級，不代表整片森林都活了。新聞面上，有策略師指出AI和Fed的顧慮被市場放大，但恐懼沒有真正解除。CNN恐懼貪婪指數報22分，</itunes:summary></item><item><title>TriLine 晚報 2026-12-14｜台股盤後分析與美股開盤前策略</title><description>今天是 12 月 14 日週一傍晚的台股盤後筆記。指數漲了兩百多點，但今天超過六成股票是黑的——這種盤面，賺錢的視角跟賠錢的視角完全相反。各位好，我是幫幫忙。加權指數收在 37028.17 點，上漲 213.78 點，漲幅 0.58%。數字漂亮，但漂亮的表象底下，資金正在做什麼事？今天幫大家拆這條線。
 
 先量體溫。追蹤的 500 檔股票，只有 153 檔收紅，319 檔收黑。指數靠權值股撐住，但多數股票其實在跌——典型的賺指數、賠價差。資金線索更關鍵：外資連兩天賣超台積電，同時倒貨三檔金融股，大 V 轉外資買超居然不到一億元。外資在退，退到哪去了？今晚美股給了一個方向。費半指數彈了超過 5%，輝達大漲近 4%，台指期夜盤一度衝上 37500。推手是 AI 雲端資本支出的最新動作，輝達、Google、Anthropic 相繼釋出新消息。但情緒呢？CNN 恐懼貪婪指數只剩 22 分，落在極度恐懼區間；期貨小台散戶多空比負 2.56%，散戶偏空。外資在賣、散戶在怕，但夜盤在漲——這三條線交織在一起，說的就是資金正在從舊主流搬向 AI 新主線。
 
