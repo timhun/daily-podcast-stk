@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 16 Dec 2026 18:08:30 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-16｜台股盤後分析與美股開盤前策略</title><description>今天是 12 月 16 日週三傍晚的台股盤後筆記。CNN 恐懼貪婪指數只剩 22 分，市場說「極度恐懼」。但今天台股卻暴漲 764 點。誰在恐懼？誰又在偷偷進場？各位朋友大家好，我是幫幫忙。加權指數收在 36866.52 點，漲幅 2.12%。一條巨大的裂縫，就藏在恐懼跟暴漲之間。今天我們不報流水帳，我們要把這條裂縫拆開來，看看裡面到底藏著什麼樣的資金故事。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Thu, 17 Dec 2026 12:14:13 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-16｜美股盤後分析與台股開盤前策略</title><description>費半昨晚暴漲6.57%，但CNN恐懼貪婪指數卻只剩23分、掉進極度恐懼。嘴巴說怕、身體很誠實——這兩件事同時發生，今天台股要怎麼走？早安，我是幫幫忙。現在是12月16日週三美股收盤後，帶你拆解這組矛盾訊號，為今天台股開盤前整理觀察重點。這集用四大ETF代理反映華爾街資金風向，讓你在九點開盤前先站穩腳步。
+
+先講結論：昨晚不是普漲，是一場板塊大搬家。道瓊30 ETF代理DIA只漲0.39%、收479.43，S&amp;P 500 ETF代理SPY漲1.10%、收696.15，但Nasdaq 100 ETF代理QQQ漲1.98%、收638.94，費城半導體ETF代理SOXX更暴衝6.57%、收136.84。道瓊跟費半的漲幅差了十幾倍，資金很明顯從傳產、防禦型個股撤出，全速竄進半導體與科技。這不是雨露均霑，是集中火力。
+
+那為什麼資金敢這樣衝？過去十二小時有兩條關鍵新聞。第一，AI推升美股總市值衝上74.9兆美元新高，但散戶同時提領獲利、硬扛頑固通膨——大戶加碼、散戶落跑，資金結構正在重塑。第二，輝達客戶融資受阻，白話講就是下游客戶想買晶片但銀行不借錢了，這直接威脅輝達明年近三成營收來源。消息面偏空，費半卻暴漲，誰在買？答案是市場押注AI長期需求不會因短期信貸收緊而翻轉。再說情緒面，CNN恐懼貪婪指數23分、極度恐懼，但費城半導體漲6.57%，這種「嘴巴說怕、身體很誠實」的資金行為，往往比情緒指標更值得信賴。另外，小台散戶多空比為負2.56%，散戶偏空但大錢在進場，多空分歧正是盤前最該留意的張力。
+
+今天台股開盤前，最值得追蹤的訊號是：費半帶頭走強之後，電子權值股跳空開出，量能能不能接續放大、而非開高走低。如果量能收縮，就代表追價意愿不足，盤中容易出現震盪。風險雷達目前還有1項警示亮著，提醒我們短線波動風險還沒完全解除。把這些訊號擺在一起看，情緒極度恐懼、資金卻極度擁擠，這種矛盾往往代表市場正在醞釀轉折，盤前保持觀察、不急著下結論，會是比較從容的節奏。這就是12月16日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[費半昨晚暴漲6.57%，但CNN恐懼貪婪指數卻只剩23分、掉進極度恐懼。嘴巴說怕、身體很誠實——這兩件事同時發生，今天台股要怎麼走？早安，我是幫幫忙。現在是12月16日週三美股收盤後，帶你拆解這組矛盾訊號，為今天台股開盤前整理觀察重點。這集用四大ETF代理反映華爾街資金風向，讓你在九點開盤前先站穩腳步。
+
+先講結論：昨晚不是普漲，是一場板塊大搬家。道瓊30 ETF代理DIA只漲0.39%、收479.43，S&P 500 ETF代理SPY漲1.10%、收696.15，但Nasdaq 100 ETF代理QQQ漲1.98%、收638.94，費城半導體ETF代理SOXX更暴衝6.57%、收136.84。道瓊跟費半的漲幅差了十幾倍，資金很明顯從傳產、防禦型個股撤出，全速竄進半導體與科技。這不是雨露均霑，是集中火力。
+
+那為什麼資金敢這樣衝？過去十二小時有兩條關鍵新聞。第一，AI推升美股總市值衝上74.9兆美元新高，但散戶同時提領獲利、硬扛頑固通膨——大戶加碼、散戶落跑，資金結構正在重塑。第二，輝達客戶融資受阻，白話講就是下游客戶想買晶片但銀行不借錢了，這直接威脅輝達明年近三成營收來源。消息面偏空，費半卻暴漲，誰在買？答案是市場押注AI長期需求不會因短期信貸收緊而翻轉。再說情緒面，CNN恐懼貪婪指數23分、極度恐懼，但費城半導體漲6.57%，這種「嘴巴說怕、身體很誠實」的資金行為，往往比情緒指標更值得信賴。另外，小台散戶多空比為負2.56%，散戶偏空但大錢在進場，多空分歧正是盤前最該留意的張力。
+
+今天台股開盤前，最值得追蹤的訊號是：費半帶頭走強之後，電子權值股跳空開出，量能能不能接續放大、而非開高走低。如果量能收縮，就代表追價意愿不足，盤中容易出現震盪。風險雷達目前還有1項警示亮著，提醒我們短線波動風險還沒完全解除。把這些訊號擺在一起看，情緒極度恐懼、資金卻極度擁擠，這種矛盾往往代表市場正在醞釀轉折，盤前保持觀察、不急著下結論，會是比較從容的節奏。這就是12月16日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261217_us.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261217_us.mp3" length="2445104" type="audio/mpeg"/><pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:02:32</itunes:duration><itunes:summary>費半昨晚暴漲6.57%，但CNN恐懼貪婪指數卻只剩23分、掉進極度恐懼。嘴巴說怕、身體很誠實——這兩件事同時發生，今天台股要怎麼走？早安，我是幫幫忙。現在是12月16日週三美股收盤後，帶你拆解這組矛盾訊號，為今天台股開盤前整理觀察重點。這集用四大ETF代理反映華爾街資金風向，讓你在九點開盤前先站穩腳步。
+
+先講結論：昨晚不是普漲，是一場板塊大搬家。道瓊30 ETF代理DIA只漲0.39%、收479.43，S&amp;P 500 ETF代理SPY漲1.10%、收696.15，但Nasdaq 100 ETF代理QQQ漲1.98%、收638.94，費城半導體ETF代理SOXX更暴衝6.57%、收136.84。道瓊跟費半的漲幅差了十幾倍，資金很明顯從傳產、防禦型個股撤出，全速竄進半導體與科技。這不是雨露均霑，是集中火力。
+
+那為什麼資金敢這樣衝？過去十二小時有兩條關鍵新聞。第一，AI推升美股總市值衝上74.9兆美元新高，但散戶同時提領獲利、硬扛頑固通膨——大戶加碼、散戶落跑，資金結構正在重塑。第二，輝達客戶融資受阻，白話講就是下游客戶想買晶片但銀行不借錢了，這直接威脅輝達明年近三成營收來源。消息面偏空</itunes:summary></item><item><title>TriLine 晚報 2026-12-16｜台股盤後分析與美股開盤前策略</title><description>今天是 12 月 16 日週三傍晚的台股盤後筆記。CNN 恐懼貪婪指數只剩 22 分，市場說「極度恐懼」。但今天台股卻暴漲 764 點。誰在恐懼？誰又在偷偷進場？各位朋友大家好，我是幫幫忙。加權指數收在 36866.52 點，漲幅 2.12%。一條巨大的裂縫，就藏在恐懼跟暴漲之間。今天我們不報流水帳，我們要把這條裂縫拆開來，看看裡面到底藏著什麼樣的資金故事。
 
 先量體溫。500 檔追蹤股票裡，367 檔收紅、106 檔收黑，超過七成一起漲——這不是幾檔權值股硬撐，是買盤真的普遍進場。但矛盾來了：外資大 V 反轉，居然只買超不到 1 億元，還連 2 天賣台積電、倒貨 3 檔金融股。誰在買？散戶。期貨小台散戶多空比 -2.56%，恐懼貪婪指數 22 分，理論上散戶應該在怕。但他們沒有。為什麼？過去 12 小時，AI 資金 massively 噴發——費半強彈逾 5%、輝達大漲 3.8%、台積電 ADR 飆 5.4%，台指期夜盤一度衝上 37500 點。散戶看到了，所以敢進。外資看到了，但還在觀望。恐懼指數 22 分和大漲 764 點同時存在，答案就是：散戶搶跑、外資按兵不動。這條裂縫，就是今天最重要的線索。
 
