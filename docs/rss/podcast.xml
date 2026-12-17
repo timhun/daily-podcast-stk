@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Thu, 17 Dec 2026 14:41:13 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-17｜台股盤後分析與美股開盤前策略</title><description>大盤一天狂漲 1400.71 點、漲幅高達約 3.80%，看著滿江紅的盤面，你心裡是不是正在天人交戰：現在追會不會追在最高點，不追又怕錯過行情？先別急，今天有個關鍵訊號正悄悄亮著紅燈。各位朋友大家好，我是幫幫忙，今天是 12 月 17 日週四傍晚的台股盤後筆記，我們不只拆解今天台股資金藏在哪裡，也會一併整理今晚美股開盤前的觀察重點與部位節奏。先報正式收盤數字，加權指數收在 38267.23 點，較前一交易日上漲1400.71點，漲幅約 3.80%。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Thu, 17 Dec 2026 23:44:35 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-17｜美股盤後分析與台股開盤前策略</title><description>費半一夜暴漲 8.73%，但華爾街恐懼指數只報 32 分，歸在「恐懼」等級。市場到底在怕什麼？還是根本沒在怕？早安，我是幫幫忙。12 月 17 日週四美股收盤，四大指數與費半全數反攻，今天我們拆解這股熱度背後的資金移動，為台股開盤前整理觀察重點。這集用四大 ETF 代理反映華爾街資金風向，讓你在九點開盤前先站穩腳步。
+
+昨晚最關鍵的數字，不是費半漲了多少，而是費半跟道瓊之間超過 6 個百分點的差距。SOXX 半導體 ETF 代理收在 148.78，漲約 8.73%；DIA 道瓊 ETF 代理收在 490.23，漲約 2.25%。同一個晚上，華爾街的錢只在做一件事——搬進半導體。QQQ 那指 ETF 代理收在 667.39，漲約 4.45%；SPY 標普 ETF 代理收在 719.14，漲約 3.30%，科技整體強勁，但資金明顯更集中在上游。
+
+價格暴漲、情緒卻停在冰點——這個矛盾就是今天開盤前最值得拆的線索。過去 12 小時，輝達大漲近 12%，點火費半暴漲 8%、那指強彈 4%，科技股領軍反彈。台指期夜盤同步狂飆 1538 點，站回 4 萬關卡。但 CNN 恐懼貪婪指數只有 32 分，落在「恐懼」區間；散戶多空比 -2.56%，站在空方。錢在衝，人卻在怕——誰在買？機構資金趁恐懼拉抬半導體，散戶反而觀望甚至偏空。新聞輿情 7 則偏多、1 則偏空，整體偏多，但川普對華許「目前感到失望」、不滿聯準會升息，地緣與貨幣政策的變數還在。
+
+回到開場那個問題：市場在怕什麼？答案可能是——怕這波半導體暴漲只靠情緒推，缺乏更寬的基本面支撐。今天台股開盤，重點看權值股跳空後能否放量續攻，而非開高走低。風險雷達目前還有 2 盞警示燈亮著，短線波動風險還沒完全解除，可以思考是否需要保留更多彈性。把這些訊號擺在一起，35% 左右的水位對應的是一種進可攻、退可守的研究框架——有部位能參與行情，也留著現金應對突發震盪。這就是 12 月 17 日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[費半一夜暴漲 8.73%，但華爾街恐懼指數只報 32 分，歸在「恐懼」等級。市場到底在怕什麼？還是根本沒在怕？早安，我是幫幫忙。12 月 17 日週四美股收盤，四大指數與費半全數反攻，今天我們拆解這股熱度背後的資金移動，為台股開盤前整理觀察重點。這集用四大 ETF 代理反映華爾街資金風向，讓你在九點開盤前先站穩腳步。
+
+昨晚最關鍵的數字，不是費半漲了多少，而是費半跟道瓊之間超過 6 個百分點的差距。SOXX 半導體 ETF 代理收在 148.78，漲約 8.73%；DIA 道瓊 ETF 代理收在 490.23，漲約 2.25%。同一個晚上，華爾街的錢只在做一件事——搬進半導體。QQQ 那指 ETF 代理收在 667.39，漲約 4.45%；SPY 標普 ETF 代理收在 719.14，漲約 3.30%，科技整體強勁，但資金明顯更集中在上游。
+
+價格暴漲、情緒卻停在冰點——這個矛盾就是今天開盤前最值得拆的線索。過去 12 小時，輝達大漲近 12%，點火費半暴漲 8%、那指強彈 4%，科技股領軍反彈。台指期夜盤同步狂飆 1538 點，站回 4 萬關卡。但 CNN 恐懼貪婪指數只有 32 分，落在「恐懼」區間；散戶多空比 -2.56%，站在空方。錢在衝，人卻在怕——誰在買？機構資金趁恐懼拉抬半導體，散戶反而觀望甚至偏空。新聞輿情 7 則偏多、1 則偏空，整體偏多，但川普對華許「目前感到失望」、不滿聯準會升息，地緣與貨幣政策的變數還在。
+
+回到開場那個問題：市場在怕什麼？答案可能是——怕這波半導體暴漲只靠情緒推，缺乏更寬的基本面支撐。今天台股開盤，重點看權值股跳空後能否放量續攻，而非開高走低。風險雷達目前還有 2 盞警示燈亮著，短線波動風險還沒完全解除，可以思考是否需要保留更多彈性。把這些訊號擺在一起，35% 左右的水位對應的是一種進可攻、退可守的研究框架——有部位能參與行情，也留著現金應對突發震盪。這就是 12 月 17 日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261218_us.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261218_us.mp3" length="2608526" type="audio/mpeg"/><pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:02:43</itunes:duration><itunes:summary>費半一夜暴漲 8.73%，但華爾街恐懼指數只報 32 分，歸在「恐懼」等級。市場到底在怕什麼？還是根本沒在怕？早安，我是幫幫忙。12 月 17 日週四美股收盤，四大指數與費半全數反攻，今天我們拆解這股熱度背後的資金移動，為台股開盤前整理觀察重點。這集用四大 ETF 代理反映華爾街資金風向，讓你在九點開盤前先站穩腳步。
+
+昨晚最關鍵的數字，不是費半漲了多少，而是費半跟道瓊之間超過 6 個百分點的差距。SOXX 半導體 ETF 代理收在 148.78，漲約 8.73%；DIA 道瓊 ETF 代理收在 490.23，漲約 2.25%。同一個晚上，華爾街的錢只在做一件事——搬進半導體。QQQ 那指 ETF 代理收在 667.39，漲約 4.45%；SPY 標普 ETF 代理收在 719.14，漲約 3.30%，科技整體強勁，但資金明顯更集中在上游。
+
+價格暴漲、情緒卻停在冰點——這個矛盾就是今天開盤前最值得拆的線索。過去 12 小時，輝達大漲近 12%，點火費半暴漲 8%、那指強彈 4%，科技股領軍反彈。台指期夜盤同步狂飆 1538 點，站回 4 萬關卡。但 CNN 恐懼貪婪指數只有 32 分</itunes:summary></item><item><title>TriLine 晚報 2026-12-17｜台股盤後分析與美股開盤前策略</title><description>大盤一天狂漲 1400.71 點、漲幅高達約 3.80%，看著滿江紅的盤面，你心裡是不是正在天人交戰：現在追會不會追在最高點，不追又怕錯過行情？先別急，今天有個關鍵訊號正悄悄亮著紅燈。各位朋友大家好，我是幫幫忙，今天是 12 月 17 日週四傍晚的台股盤後筆記，我們不只拆解今天台股資金藏在哪裡，也會一併整理今晚美股開盤前的觀察重點與部位節奏。先報正式收盤數字，加權指數收在 38267.23 點，較前一交易日上漲1400.71點，漲幅約 3.80%。
 
 先量一下今天盤面體溫：在追蹤的 500 檔主要股票裡，今天有 430 檔收紅、8 檔平盤、62 檔收黑。超過七成股票一起收紅，代表今天不是只有少數權值股在硬撐，而是市場買盤真的願意普遍進場。過去12小時最重要的新聞：總經面，「外資賣到快不認識台股！央行突襲升息半碼能止血嗎？專家分析利多、利空」以及「楊金龍點名輝達！直言『AI亂流未解』 央行揭3大關鍵殺盤元兇」；AI面，「鴻佰科技傳『近百片輝達晶片遭竊』！主管、作業員涉案12人收押 鴻海：已解雇零容忍」以及「台積電一檔占台股逾四成學者示警AI榮景背後隱憂- 產業」。投資情緒上，CNN 恐懼貪婪指數報 25 分、屬於「極度恐懼」（觀測日 2026-12-17）；期貨小台散戶多空比為 -2.56%（2026-11-26）；本日新聞輿情整體偏「分歧觀望」（1則偏多、1則偏空）。
 
