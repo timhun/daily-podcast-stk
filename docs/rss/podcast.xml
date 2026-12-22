@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Tue, 22 Dec 2026 11:51:56 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-22｜台股盤後分析與美股開盤前策略</title><description>外資今天一口氣從台股提款 158 億，但盤面上照樣有股票鎖死漲停——錢到底跑去哪裡了？各位朋友大家好，我是幫幫忙，今天是 12 月 22 日週二傍晚的台股盤後筆記。加權指數收在 38667.49 點，單日下跌 853.2 點、跌幅約 2.16%。表面上看是根長黑，但盤面底下，資金其實已經在悄悄搬家。今天我們不只拆數字，更要帶你看懂——錢從哪裡流出、又往哪裡移動。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Tue, 22 Dec 2026 23:47:47 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-22｜美股盤後分析與台股開盤前策略</title><description>費半昨晚一根重挫 4.68%，但台指夜盤只殺了 334 點——台股到底跌夠了沒，還是昨晚根本沒跌完？早安，我是幫幫忙。現在是 12 月 22 日週二，美股已經收完盤，今天台股九點開盤前，帶你看懂華爾街的資金到底怎麼搬家。這集用代表美股四大方向的 ETF 代理，漲跌幅能準確反映資金風向，讓你在開盤前先站穩腳步。
+
+先看四個位置的反差。費半昨晚摔了 4.68%，但道瓊只動了 0.05%——這代表華爾街不是在撤，是在換座位：錢從 AI 半導體搬到了傳產與防禦型類股。SPY 收在 728.7，跌約 0.38%，大盤骨架還沒散。QQQ 收在 669.19，跌約 1.30%，科技股整體也被波及。DIA 收在 497.12，幾乎沒動。SOXX 收在 140.61，跌約 4.68%，是四個裡面摔最重的。一句話總結：錢從半導體撤，搬進防禦股，大盤只受了皮傷。
+
+昨晚最大變數是輝達被標普下調評等，直接引爆費半重挫、那指終結連四紅。重點不是輝達跌多少，而是市場開始質疑 AI 估值是否透支——這個情緒會沿著台積電、廣達、緯創等 AI 供應鏈，傳導到今天台股開盤。再看情緒面：CNN 恐懼貪婪指數報 44 分，落在「恐懼」區間；期貨小台散戶多空比 -2.56%；本日新聞輿情偏空，0 則偏多、9 則偏空。三個訊號指向同一件事——市場情緒正在收緊，資金搬家的動能短期不容易停。
+
+今天開盤前，重點觀察電子權值與 AI 供應鏈是否開低守穩，切忌盲目搶接。三盞警示燈還亮著，短線波動風險未完全解除，目前水位配置偏向保守，持股水位壓在 15% 左右，先把資金保護好，等趨勢更明朗再說。這就是 12 月 22 日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[費半昨晚一根重挫 4.68%，但台指夜盤只殺了 334 點——台股到底跌夠了沒，還是昨晚根本沒跌完？早安，我是幫幫忙。現在是 12 月 22 日週二，美股已經收完盤，今天台股九點開盤前，帶你看懂華爾街的資金到底怎麼搬家。這集用代表美股四大方向的 ETF 代理，漲跌幅能準確反映資金風向，讓你在開盤前先站穩腳步。
+
+先看四個位置的反差。費半昨晚摔了 4.68%，但道瓊只動了 0.05%——這代表華爾街不是在撤，是在換座位：錢從 AI 半導體搬到了傳產與防禦型類股。SPY 收在 728.7，跌約 0.38%，大盤骨架還沒散。QQQ 收在 669.19，跌約 1.30%，科技股整體也被波及。DIA 收在 497.12，幾乎沒動。SOXX 收在 140.61，跌約 4.68%，是四個裡面摔最重的。一句話總結：錢從半導體撤，搬進防禦股，大盤只受了皮傷。
+
+昨晚最大變數是輝達被標普下調評等，直接引爆費半重挫、那指終結連四紅。重點不是輝達跌多少，而是市場開始質疑 AI 估值是否透支——這個情緒會沿著台積電、廣達、緯創等 AI 供應鏈，傳導到今天台股開盤。再看情緒面：CNN 恐懼貪婪指數報 44 分，落在「恐懼」區間；期貨小台散戶多空比 -2.56%；本日新聞輿情偏空，0 則偏多、9 則偏空。三個訊號指向同一件事——市場情緒正在收緊，資金搬家的動能短期不容易停。
+
+今天開盤前，重點觀察電子權值與 AI 供應鏈是否開低守穩，切忌盲目搶接。三盞警示燈還亮著，短線波動風險未完全解除，目前水位配置偏向保守，持股水位壓在 15% 左右，先把資金保護好，等趨勢更明朗再說。這就是 12 月 22 日的早報筆記，祝你今天操作保持紀律，我們傍晚台股收盤見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261223_us.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261223_us.mp3" length="1965287" type="audio/mpeg"/><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:02:02</itunes:duration><itunes:summary>費半昨晚一根重挫 4.68%，但台指夜盤只殺了 334 點——台股到底跌夠了沒，還是昨晚根本沒跌完？早安，我是幫幫忙。現在是 12 月 22 日週二，美股已經收完盤，今天台股九點開盤前，帶你看懂華爾街的資金到底怎麼搬家。這集用代表美股四大方向的 ETF 代理，漲跌幅能準確反映資金風向，讓你在開盤前先站穩腳步。
+
+先看四個位置的反差。費半昨晚摔了 4.68%，但道瓊只動了 0.05%——這代表華爾街不是在撤，是在換座位：錢從 AI 半導體搬到了傳產與防禦型類股。SPY 收在 728.7，跌約 0.38%，大盤骨架還沒散。QQQ 收在 669.19，跌約 1.30%，科技股整體也被波及。DIA 收在 497.12，幾乎沒動。SOXX 收在 140.61，跌約 4.68%，是四個裡面摔最重的。一句話總結：錢從半導體撤，搬進防禦股，大盤只受了皮傷。
+
+昨晚最大變數是輝達被標普下調評等，直接引爆費半重挫、那指終結連四紅。重點不是輝達跌多少，而是市場開始質疑 AI 估值是否透支——這個情緒會沿著台積電、廣達、緯創等 AI 供應鏈，傳導到今天台股開盤。再看情緒面：CNN 恐懼貪婪指數報 44 分，落</itunes:summary></item><item><title>TriLine 晚報 2026-12-22｜台股盤後分析與美股開盤前策略</title><description>外資今天一口氣從台股提款 158 億，但盤面上照樣有股票鎖死漲停——錢到底跑去哪裡了？各位朋友大家好，我是幫幫忙，今天是 12 月 22 日週二傍晚的台股盤後筆記。加權指數收在 38667.49 點，單日下跌 853.2 點、跌幅約 2.16%。表面上看是根長黑，但盤面底下，資金其實已經在悄悄搬家。今天我們不只拆數字，更要帶你看懂——錢從哪裡流出、又往哪裡移動。
 
 先量一下今天盤面體溫。追蹤的 500 檔主要股票裡，174 檔收紅、291 檔收黑，超過六成個股在承壓。這種全面賣壓下，最重要的不是急著撿便宜，而是找到「誰還能逆勢站穩」。資金搬家的故事是這樣的：外資提款 158 億，整體偏從大型權值與傳統電子撤出。但同一時間，AI 光通訊訂單旺到明年第二季，楠梓電直接亮燈兩根漲停。錢沒有離開市場，是在盤面內部從舊主流搬進新主流。另外，八方雲集董座說明年美國再展八店，消費Expansion訊號浮現；歐洲央行則示警可能仍需升息，宏觀風險仍在。情緒面，CNN 恐懼貪婪指數報 42 分、落在「恐懼」區間；散戶期貨部位目前仍偏空，不過這個數字已近一個月未更新，僅供方向性參考。整體新聞輿情偏空，但空聲浪中，AI 光通訊與網通晶片的結構性訂單，就是資金唯一逆勢聚集的方向。
 
