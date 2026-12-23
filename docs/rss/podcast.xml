@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 23 Dec 2026 10:56:29 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-23｜台股盤後分析與美股開盤前策略</title><description>今天是 12 月 23 日週三傍晚的台股盤後筆記。加權指數今天重挫 1396.36 點，收在 37271.13 點，跌幅約 3.61%——帳面一片綠油油，這種時候最容易做出後悔的決定。先深呼吸，今天帶你把盤面拆開，看錢從哪裡跑出来、又藏到哪裡去。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 23 Dec 2026 11:54:32 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-23｜台股盤後分析與美股開盤前策略</title><description>單日蒸發近一千四百點，這種盤你第一個想做的動作是什麼？先別急，三分鐘帶你看懂資金真正去了哪裡。各位朋友大家好，我是幫幫忙，今天是 12 月 23 日週三傍晚的台股盤後筆記。加權指數收在 37271.13 點，較前一交易日下跌 1396.36 點，跌幅約 3.61%。數字背后最重要的問題只有一個——錢，從哪裡搬走、又搬去了哪裡？今天我們沿著這條線，把盤面拆開，也一併整理今晚美股開盤前的觀察重點。
 
-先量體溫。追蹤的 500 檔主要股票裡，今天只有 72 檔收紅、418 檔收黑，超過八成的個股同步承受賣壓。但細看資金流向，故事就有意思了——外資今天買超台股 103 億元，方向很明確：加碼金控股、調節主動 ETF。金控是防禦型資產，外資在大跌日把錢往金控搬，說明了什麼？過去幾輪大跌行情裡，外資通常先撤高動能科技、再分批布局防禦，金控往往不是第一站，而是中段確認訊號。這次才剛起步、還是已經走到後段，是明天最值得追蹤的線索。情緒面也值得對照：CNN 恐懼貪婪指數報 44 分，落在「恐懼」區間；期貨小台散戶多空比 -2.56%；本日新聞輿情偏空，1 則偏多、3 則偏空。整體資金動能仍偏多，但波動加劇時，守住自己預設的風險底線，遠比預測明天漲跌重要。
+先看體溫。追蹤的 500 檔主要股票裡，72 檔收紅、10 檔平盤、418 檔收黑，超過八成個股挨賣壓。但今天盤面最關鍵的一條線索，是輝達。謝金河直接說「台股命運與輝達同步」，而輝達今年砸超過 700 億美元在 AI 基礎建設上——這筆錢沒有消失，它正在重新分配。川普一聲「再看看」讓 AI 晶片禁令出現變數，不確定性拉高短線避險情緒，CNN 恐懼貪婪指數掉到 44 分、落在「恐懼」區間，新聞輿情整體偏空。但同一條資金鏈上，台積電發行 69 億元綠債、智易和中磊逆勢大漲，本質上就是這筆 AI 資金在恐慌中找出口。整體畫面是：大部分資金撤離觀望，少部分資金更積極地往 AI 應用端移動。
 
-那今天誰在漲？前三名是大漲約 9.81% 的精誠、9.76% 的智易、9.44% 的中磊——全部是資通訊基建股。相對地，信騊、台灣人精、宏致都跌到漲停板 -10%。你發現了嗎？外資買的金控和逆勢大漲的基建股，其實是兩條不一樣的資金支線。一個說明市場在做防禦配置，另一個說明資金同時在押注 AI 基礎建設的長線題材。兩條線並行，但共同點是——高動能科技股被大幅提款。謝金河今天說「台股命運與輝達同步」，川普對 AI 晶片禁令一句「再看看」，就夠讓市場重新定價。今晚美股開盤前，重點觀察費半與科技權值 ADR 能不能止穩。拉遠一點，我們這套順勢操作、看錯嚴格停損的紀律模型，實測勝率維持在 72.22%、累積報酬 2.2%。真正拉開差距的，從來不是猜對方向，而是看錯時有沒有紀律守住下檔。
+沿著這條線看今天的資金主角。逆勢領跑的精誠大漲約 9.81%、智易約 9.76%、中磊約 9.44%——三檔全是 AI 與網路基礎建設應用端，輝達 700 億美元砸下去，這些做 AI 終端部署和網路設備的公司，正是資金在恐慌中優先卡位的位置。反過來，信驊、台灣精銳、宏致三檔都跌停。信驊做伺服器 BMC 晶片，禁令一旦翻臉，首當其衝；宏致是連接器，全球貿易不确定性升溫，下游客戶先縮單。錢從硬體零組件搬到 AI 應用端，今天的故事很簡單：資金不是在撤退，是在換車道。今晚美股開盤前，重點觀察費半與科技權值 ADR 能否止穩，如果費半撐住，明天台股資金輪動的方向會更清楚。
 
-回到節奏。風險雷達目前還有 1 盞警示燈亮著，短線波動風險沒有完全解除。把今天的訊號擺在一起：外資搬向金控、基建股逆勢撐住、高動能科技被提款、整體情緒偏恐懼——市場正在同時做多防禦與做多基建，唯獨避開最貴的動能。這種時候，守住自己預設的風險底線，比預測明天漲跌有意義得多。這就是 12 月 23 日傍晚的盤後與美股開盤前筆記，明天早上美股盤後見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
-
-▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
-🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
-📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
-📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
-⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[今天是 12 月 23 日週三傍晚的台股盤後筆記。加權指數今天重挫 1396.36 點，收在 37271.13 點，跌幅約 3.61%——帳面一片綠油油，這種時候最容易做出後悔的決定。先深呼吸，今天帶你把盤面拆開，看錢從哪裡跑出来、又藏到哪裡去。
-
-先量體溫。追蹤的 500 檔主要股票裡，今天只有 72 檔收紅、418 檔收黑，超過八成的個股同步承受賣壓。但細看資金流向，故事就有意思了——外資今天買超台股 103 億元，方向很明確：加碼金控股、調節主動 ETF。金控是防禦型資產，外資在大跌日把錢往金控搬，說明了什麼？過去幾輪大跌行情裡，外資通常先撤高動能科技、再分批布局防禦，金控往往不是第一站，而是中段確認訊號。這次才剛起步、還是已經走到後段，是明天最值得追蹤的線索。情緒面也值得對照：CNN 恐懼貪婪指數報 44 分，落在「恐懼」區間；期貨小台散戶多空比 -2.56%；本日新聞輿情偏空，1 則偏多、3 則偏空。整體資金動能仍偏多，但波動加劇時，守住自己預設的風險底線，遠比預測明天漲跌重要。
-
-那今天誰在漲？前三名是大漲約 9.81% 的精誠、9.76% 的智易、9.44% 的中磊——全部是資通訊基建股。相對地，信騊、台灣人精、宏致都跌到漲停板 -10%。你發現了嗎？外資買的金控和逆勢大漲的基建股，其實是兩條不一樣的資金支線。一個說明市場在做防禦配置，另一個說明資金同時在押注 AI 基礎建設的長線題材。兩條線並行，但共同點是——高動能科技股被大幅提款。謝金河今天說「台股命運與輝達同步」，川普對 AI 晶片禁令一句「再看看」，就夠讓市場重新定價。今晚美股開盤前，重點觀察費半與科技權值 ADR 能不能止穩。拉遠一點，我們這套順勢操作、看錯嚴格停損的紀律模型，實測勝率維持在 72.22%、累積報酬 2.2%。真正拉開差距的，從來不是猜對方向，而是看錯時有沒有紀律守住下檔。
-
-回到節奏。風險雷達目前還有 1 盞警示燈亮著，短線波動風險沒有完全解除。把今天的訊號擺在一起：外資搬向金控、基建股逆勢撐住、高動能科技被提款、整體情緒偏恐懼——市場正在同時做多防禦與做多基建，唯獨避開最貴的動能。這種時候，守住自己預設的風險底線，比預測明天漲跌有意義得多。這就是 12 月 23 日傍晚的盤後與美股開盤前筆記，明天早上美股盤後見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+最後提醒一件事——大跌之日最珍貴的資產是紀律。風險雷達上目前還有 1 盞警示燈亮著，短線波動風險還沒完全解除。看錯方向就砍，不跟市場賭氣，這比猜對明天漲跌重要太多了。把節奏和風險底線守好，我們明天早上美股盤後見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
 
 ▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
 🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
 📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
 📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
-⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261223_tw.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261223_tw.mp3" length="3035262" type="audio/mpeg"/><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:03:09</itunes:duration><itunes:summary>今天是 12 月 23 日週三傍晚的台股盤後筆記。加權指數今天重挫 1396.36 點，收在 37271.13 點，跌幅約 3.61%——帳面一片綠油油，這種時候最容易做出後悔的決定。先深呼吸，今天帶你把盤面拆開，看錢從哪裡跑出来、又藏到哪裡去。
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[單日蒸發近一千四百點，這種盤你第一個想做的動作是什麼？先別急，三分鐘帶你看懂資金真正去了哪裡。各位朋友大家好，我是幫幫忙，今天是 12 月 23 日週三傍晚的台股盤後筆記。加權指數收在 37271.13 點，較前一交易日下跌 1396.36 點，跌幅約 3.61%。數字背后最重要的問題只有一個——錢，從哪裡搬走、又搬去了哪裡？今天我們沿著這條線，把盤面拆開，也一併整理今晚美股開盤前的觀察重點。
 
-先量體溫。追蹤的 500 檔主要股票裡，今天只有 72 檔收紅、418 檔收黑，超過八成的個股同步承受賣壓。但細看資金流向，故事就有意思了——外資今天買超台股 103 億元，方向很明確：加碼金控股、調節主動 ETF。金控是防禦型資產，外資在大跌日把錢往金控搬，說明了什麼？過去幾輪大跌行情裡，外資通常先撤高動能科技、再分批布局防禦，金控往往不是第一站，而是中段確認訊號。這次才剛起步、還是已經走到後段，是明天最值得追蹤的線索。情緒面也值得對照：CNN 恐懼貪婪指數報 44 分，落在「恐懼」區間；期貨小台散戶多空比 -2.56%；本日新聞輿情偏空，1 則偏多、3 則偏空。整體資金動能仍偏多，但波動加劇時，守住自己預設的風險底線，遠比預測明天漲跌重要。
+先看體溫。追蹤的 500 檔主要股票裡，72 檔收紅、10 檔平盤、418 檔收黑，超過八成個股挨賣壓。但今天盤面最關鍵的一條線索，是輝達。謝金河直接說「台股命運與輝達同步」，而輝達今年砸超過 700 億美元在 AI 基礎建設上——這筆錢沒有消失，它正在重新分配。川普一聲「再看看」讓 AI 晶片禁令出現變數，不確定性拉高短線避險情緒，CNN 恐懼貪婪指數掉到 44 分、落在「恐懼」區間，新聞輿情整體偏空。但同一條資金鏈上，台積電發行 69 億元綠債、智易和中磊逆勢大漲，本質上就是這筆 AI 資金在恐慌中找出口。整體畫面是：大部分資金撤離觀望，少部分資金更積極地往 AI 應用端移動。
 
-那今天誰在漲？前三名是大漲約 9.81% 的精誠、9.76% 的智易、9.44% 的中磊——全</itunes:summary></item><item><title>TriLine 早報 2026-12-22｜美股盤後分析與台股開盤前策略</title><description>輝達遭降評、費半重挫近 5%、台指夜盤殺了 334 點——三刀同時砍下來，今天台股九點開盤，是陷阱還是黃金坑？早安，我是幫幫忙。現在是 12 月 22 日週二，美股已經收完盤，我們幫你整理好今天台股開盤前最該盯住的觀察重點。這集用代表美股四大方向的 ETF 代理，價位跟指數本身不同量級，但漲跌幅能準確反映華爾街資金風向，讓你在九點前站穩腳步。
+沿著這條線看今天的資金主角。逆勢領跑的精誠大漲約 9.81%、智易約 9.76%、中磊約 9.44%——三檔全是 AI 與網路基礎建設應用端，輝達 700 億美元砸下去，這些做 AI 終端部署和網路設備的公司，正是資金在恐慌中優先卡位的位置。反過來，信驊、台灣精銳、宏致三檔都跌停。信驊做伺服器 BMC 晶片，禁令一旦翻臉，首當其衝；宏致是連接器，全球貿易不确定性升溫，下游客戶先縮單。錢從硬體零組件搬到 AI 應用端，今天的故事很簡單：資金不是在撤退，是在換車道。今晚美股開盤前，重點觀察費半與科技權值 ADR 能否止穩，如果費半撐住，明天台股資金輪動的方向會更清楚。
+
+最後提醒一件事——大跌之日最珍貴的資產是紀律。風險雷達上目前還有 1 盞警示燈亮著，短線波動風險還沒完全解除。看錯方向就砍，不跟市場賭氣，這比猜對明天漲跌重要太多了。把節奏和風險底線守好，我們明天早上美股盤後見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261223_tw.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261223_tw.mp3" length="2379902" type="audio/mpeg"/><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:02:28</itunes:duration><itunes:summary>單日蒸發近一千四百點，這種盤你第一個想做的動作是什麼？先別急，三分鐘帶你看懂資金真正去了哪裡。各位朋友大家好，我是幫幫忙，今天是 12 月 23 日週三傍晚的台股盤後筆記。加權指數收在 37271.13 點，較前一交易日下跌 1396.36 點，跌幅約 3.61%。數字背后最重要的問題只有一個——錢，從哪裡搬走、又搬去了哪裡？今天我們沿著這條線，把盤面拆開，也一併整理今晚美股開盤前的觀察重點。
+
+先看體溫。追蹤的 500 檔主要股票裡，72 檔收紅、10 檔平盤、418 檔收黑，超過八成個股挨賣壓。但今天盤面最關鍵的一條線索，是輝達。謝金河直接說「台股命運與輝達同步」，而輝達今年砸超過 700 億美元在 AI 基礎建設上——這筆錢沒有消失，它正在重新分配。川普一聲「再看看」讓 AI 晶片禁令出現變數，不確定性拉高短線避險情緒，CNN 恐懼貪婪指數掉到 44 分、落在「恐懼」區間，新聞輿情整體偏空。但同一條資金鏈上，台積電發行 69 億元綠債、智易和中磊逆勢大漲，本質上就是這筆 AI 資金在恐慌中找出口。整體畫面是：大部分資金撤離觀望，少部分資金更積極地往 AI 應用端移動。
+
+沿著這條</itunes:summary></item><item><title>TriLine 早報 2026-12-22｜美股盤後分析與台股開盤前策略</title><description>輝達遭降評、費半重挫近 5%、台指夜盤殺了 334 點——三刀同時砍下來，今天台股九點開盤，是陷阱還是黃金坑？早安，我是幫幫忙。現在是 12 月 22 日週二，美股已經收完盤，我們幫你整理好今天台股開盤前最該盯住的觀察重點。這集用代表美股四大方向的 ETF 代理，價位跟指數本身不同量級，但漲跌幅能準確反映華爾街資金風向，讓你在九點前站穩腳步。
 
 四個位置，一個一個看。SPY，S&amp;P 500 代理，收在 728.7，跌約 0.38%；DIA，道瓊 30 代理，收在 497.12，跌約 0.05%——這兩條大路幾乎沒動。但你看科技端：QQQ，Nasdaq 100 代理，收在 669.19，跌約 1.30%；再看 SOXX，半導體代理，收在 140.61，跌約 4.68%。道瓊只跌 0.05%，費半卻摔了快 5%，差了將近一百倍。這說明什麼？華爾街的錢沒有全跑，而是從科技股、半導體這些高估值區塊，大幅搬進防禦型個股避風頭。資金搬家，搬得又快又狠。
 
