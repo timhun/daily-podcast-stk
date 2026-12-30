@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 30 Dec 2026 10:08:48 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 早報 2026-12-29｜美股盤後分析與台股開盤前策略</title><description>費半昨晚一口氣摔掉近 2%，但道瓊幾乎沒動——這種科技重摔、傳產紋風不動的極端分化，今天台股電子股要怎麼開？早安，我是幫幫忙。12 月 29 日週二美股收完盤，今天早報幫你拆一個問題：華爾街的錢，昨晚到底搬去了哪裡？用四大 ETF 代理的漲跌幅，在九點開盤前帶你站穩腳步。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link><description>掌握美股台股、科技、AI 與投資機會，每日兩集！</description><atom:link href="https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://timhun.github.io/daily-podcast-stk/img/cover.jpg</url><title>幫幫忙說AI投資</title><link>https://f005.backblazeb2.com/file/daily-podcast-stk/podcast.xml</link></image><language>zh-TW</language><lastBuildDate>Wed, 30 Dec 2026 10:52:57 +0000</lastBuildDate><itunes:author>幫幫忙AI投資腦</itunes:author><itunes:category text="Business"><itunes:category text="Investing"/></itunes:category><itunes:image href="https://timhun.github.io/daily-podcast-stk/img/cover.jpg"/><itunes:explicit>no</itunes:explicit><itunes:owner><itunes:name>幫幫忙AI投資腦</itunes:name><itunes:email>tim.oneway@gmail.com</itunes:email></itunes:owner><item><title>TriLine 晚報 2026-12-30｜台股盤後分析與美股開盤前策略</title><description>指數漲了三百點，但你帳戶裡超過一半的股票，可能是綠的。這種盤面最危險的地方在哪裡？各位朋友大家好，我是幫幫忙，今天是 12 月 30 日週三傍晚的台股盤後筆記。加權指數收在 39075.91 點，上漲 301.47 點，漲幅約 0.78%。數字很漂亮對吧？但先別急著關手機，今天盤面底下藏著的資金訊號，比那三百點重要太多了。
+
+先講一個矛盾。昨夜費城半導體指數重挫近 2%，台積電ADR摔了 1.56%，台指期夜盤一度跌了 370 點。照理說今天台股應該承壓才對，結果呢？尾盤爆量急拉，台積電單檔貢獻大約 280 點漲幅，幾乎把三百點的漲幅全扛起來了。夜黑日紅，誰在進場？答案很明顯——國內資金正在搶先卡位。但問題來了，在追蹤的 500 檔主要股票裡，今天只有 217 檔收紅，超過一半、246 檔其實是收黑的。也就是說，今天的紅盤是權值股撐出來的，不是全面性的資金回流。這種賺指數賠價差的盤面，最容易讓人誤判情勢。再看外圍情緒，CNN 恐懼貪婪指數報 49 分，中性偏保守；本日新聞輿情整體偏分歧，多空消息各執一端。市場現在不是沒有方向，而是方向太多、彼此打架。
+
+資金集中的地方，就是答案所在。今天領漲前三強：和淞大漲約 10.41%、聯陽漲了 10.0%、波若威漲了 10.0%。相對地，來億-KY 跌了 10.0%、中裕跌約 9.88%、智通跌約 7.60%。大盤只漲三百點，但個股強弱落差動輒十趴，這說明什麼？說明資金正在劇烈輪動，不是普漲，是搬家。從權值股到中小型題材股，錢從哪裡出來、又往哪裡去，這條線比指數本身更值得追蹤。今晚美股開盤前，重點觀察費半與科技權值ADR能否止穩——如果昨夜賣壓延續，今天尾盤那波急拉的意義就要重新解讀。風險雷達目前仍有 1 項警示亮著，以風險預算角度思考，目前市場容許的積極度大約落在八成上下，這是水位參考，不是方向判斷。拉遠一點看，我們這套順勢操作的紀律模型，核心不在於猜對多少次，而在於看錯方向時，平均虧損能不能被嚴格的停損控制在一個很小的範圍。累積報酬 1.66%，靠的不是勝率，是期望值。
+
+回到今天最重要的那條因果鏈：費半重挫、台積電ADR下跌，但國內資金尾盤逆勢卡位，把指數撐過三百點——問題是，超過一半的股票根本沒跟上。這就是一個典型的「有動能、但沒有廣度」的盤面。短線波動風險還沒完全解除，節奏上守住停損底線，比追逐漲幅更關鍵。這就是 12 月 30 日的傍晚台股盤後與美股開盤前筆記，把節奏和風險底線守好，我們明天早上美股盤後見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。</description><content:encoded><![CDATA[指數漲了三百點，但你帳戶裡超過一半的股票，可能是綠的。這種盤面最危險的地方在哪裡？各位朋友大家好，我是幫幫忙，今天是 12 月 30 日週三傍晚的台股盤後筆記。加權指數收在 39075.91 點，上漲 301.47 點，漲幅約 0.78%。數字很漂亮對吧？但先別急著關手機，今天盤面底下藏著的資金訊號，比那三百點重要太多了。
+
+先講一個矛盾。昨夜費城半導體指數重挫近 2%，台積電ADR摔了 1.56%，台指期夜盤一度跌了 370 點。照理說今天台股應該承壓才對，結果呢？尾盤爆量急拉，台積電單檔貢獻大約 280 點漲幅，幾乎把三百點的漲幅全扛起來了。夜黑日紅，誰在進場？答案很明顯——國內資金正在搶先卡位。但問題來了，在追蹤的 500 檔主要股票裡，今天只有 217 檔收紅，超過一半、246 檔其實是收黑的。也就是說，今天的紅盤是權值股撐出來的，不是全面性的資金回流。這種賺指數賠價差的盤面，最容易讓人誤判情勢。再看外圍情緒，CNN 恐懼貪婪指數報 49 分，中性偏保守；本日新聞輿情整體偏分歧，多空消息各執一端。市場現在不是沒有方向，而是方向太多、彼此打架。
+
+資金集中的地方，就是答案所在。今天領漲前三強：和淞大漲約 10.41%、聯陽漲了 10.0%、波若威漲了 10.0%。相對地，來億-KY 跌了 10.0%、中裕跌約 9.88%、智通跌約 7.60%。大盤只漲三百點，但個股強弱落差動輒十趴，這說明什麼？說明資金正在劇烈輪動，不是普漲，是搬家。從權值股到中小型題材股，錢從哪裡出來、又往哪裡去，這條線比指數本身更值得追蹤。今晚美股開盤前，重點觀察費半與科技權值ADR能否止穩——如果昨夜賣壓延續，今天尾盤那波急拉的意義就要重新解讀。風險雷達目前仍有 1 項警示亮著，以風險預算角度思考，目前市場容許的積極度大約落在八成上下，這是水位參考，不是方向判斷。拉遠一點看，我們這套順勢操作的紀律模型，核心不在於猜對多少次，而在於看錯方向時，平均虧損能不能被嚴格的停損控制在一個很小的範圍。累積報酬 1.66%，靠的不是勝率，是期望值。
+
+回到今天最重要的那條因果鏈：費半重挫、台積電ADR下跌，但國內資金尾盤逆勢卡位，把指數撐過三百點——問題是，超過一半的股票根本沒跟上。這就是一個典型的「有動能、但沒有廣度」的盤面。短線波動風險還沒完全解除，節奏上守住停損底線，比追逐漲幅更關鍵。這就是 12 月 30 日的傍晚台股盤後與美股開盤前筆記，把節奏和風險底線守好，我們明天早上美股盤後見！本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。
+
+▶️ YouTube 頻道：https://youtube.com/channel/UC1yYPJ_S8lyEOkeACsX2-SQ
+🎧 Podcast RSS：https://timhun.github.io/daily-podcast-stk/rss/podcast.xml
+📘 Facebook 粉專：幫幫忙談財經（https://www.facebook.com/1132522409941861）
+📮 主持人：幫幫忙（每日美股開盤前／台股收盤後雙時段更新）
+⚠️ 本系統為獨立研發之研究工具，所有輸出僅供個人研究參考，不構成投資建議。]]></content:encoded><guid isPermaLink="false">https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261230_tw.mp3</guid><enclosure url="https://f005.backblazeb2.com/file/daily-podcast-stk/daily-podcast-stk-20261230_tw.mp3" length="3287710" type="audio/mpeg"/><pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate><itunes:duration>0:03:25</itunes:duration><itunes:summary>指數漲了三百點，但你帳戶裡超過一半的股票，可能是綠的。這種盤面最危險的地方在哪裡？各位朋友大家好，我是幫幫忙，今天是 12 月 30 日週三傍晚的台股盤後筆記。加權指數收在 39075.91 點，上漲 301.47 點，漲幅約 0.78%。數字很漂亮對吧？但先別急著關手機，今天盤面底下藏著的資金訊號，比那三百點重要太多了。
+
+先講一個矛盾。昨夜費城半導體指數重挫近 2%，台積電ADR摔了 1.56%，台指期夜盤一度跌了 370 點。照理說今天台股應該承壓才對，結果呢？尾盤爆量急拉，台積電單檔貢獻大約 280 點漲幅，幾乎把三百點的漲幅全扛起來了。夜黑日紅，誰在進場？答案很明顯——國內資金正在搶先卡位。但問題來了，在追蹤的 500 檔主要股票裡，今天只有 217 檔收紅，超過一半、246 檔其實是收黑的。也就是說，今天的紅盤是權值股撐出來的，不是全面性的資金回流。這種賺指數賠價差的盤面，最容易讓人誤判情勢。再看外圍情緒，CNN 恐懼貪婪指數報 49 分，中性偏保守；本日新聞輿情整體偏分歧，多空消息各執一端。市場現在不是沒有方向，而是方向太多、彼此打架。
+
+資金集中的地方，就是答案所在。今</itunes:summary></item><item><title>TriLine 早報 2026-12-29｜美股盤後分析與台股開盤前策略</title><description>費半昨晚一口氣摔掉近 2%，但道瓊幾乎沒動——這種科技重摔、傳產紋風不動的極端分化，今天台股電子股要怎麼開？早安，我是幫幫忙。12 月 29 日週二美股收完盤，今天早報幫你拆一個問題：華爾街的錢，昨晚到底搬去了哪裡？用四大 ETF 代理的漲跌幅，在九點開盤前帶你站穩腳步。
 
 昨晚華爾街做了一件事——把錢從半導體搬出來。SOXX 半導體 ETF 代理收在 139.97，跌 1.85%，四個裡面摔最重。QQQ 那斯達克 100 代理收在 674.72，跌 0.58%，科技股賣壓跟着呼吸。SPY 標普 500 代理收在 736.27，跌 0.31%，整體市場有傷但不致命。道瓊 30 的 DIA 收在 503.8，只跌 0.06%，幾乎沒動。你看，道瓊快躺平、費半重摔——資金不是全面撤退，是在科技與防禦之間大搬家。
 
